@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Page",
+    "pages/Page1",
+    "pages/Page2",
+    "pages/Launcher",
+    "pages/Power1"
+  ]
+}
